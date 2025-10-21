@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Picking-Delay-Calculator/static/css/main.f39c5957.css",
+    "main.js": "/Picking-Delay-Calculator/static/js/main.0dd4e3ca.js",
+    "index.html": "/Picking-Delay-Calculator/index.html",
+    "main.f39c5957.css.map": "/Picking-Delay-Calculator/static/css/main.f39c5957.css.map",
+    "main.0dd4e3ca.js.map": "/Picking-Delay-Calculator/static/js/main.0dd4e3ca.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f39c5957.css",
+    "static/js/main.0dd4e3ca.js"
+  ]
+}
